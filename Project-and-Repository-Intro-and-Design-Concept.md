@@ -1,4 +1,4 @@
-**### ## ### Project Name/ Site Name:		“Coding Jobs” **
+Project Name/ Site Name:		“Coding Jobs” 
 					By Team Sloth
 
 Intro:   We are the Team Sloth and wish to take this chance to introduce you to our website, titled “Coding Jobs”.   The members (Jason,  Ren,  Brennen, Kevin) put into some significant work  and collaborated to launch this project, and thanks to their effort and time.
